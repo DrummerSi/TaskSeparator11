@@ -5,10 +5,10 @@ namespace Splitter
         public FormSplitter()
         {
             InitializeComponent();
-            (new Core.DropShadow()).ApplyShadows(this);
+            DropShadow.ApplyShadows(this);
         }
 
-        private void btnClose_Click(object sender, EventArgs e)
+        private void BtnClose_Click(object sender, EventArgs e)
         {
             Application.Exit();
         }
