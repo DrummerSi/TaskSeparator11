@@ -41,7 +41,7 @@
             this.btnCreate.TabIndex = 1;
             this.btnCreate.Text = "Create Separator";
             this.btnCreate.UseVisualStyleBackColor = true;
-            this.btnCreate.Click += new System.EventHandler(this.btnCreate_Click);
+            this.btnCreate.Click += new System.EventHandler(this.BtnCreate_Click);
             // 
             // label1
             // 

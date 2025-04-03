@@ -1,8 +1,8 @@
 {
-  "profiles": {
-    "Splitter": {
-      "commandName": "Project",
-      "commandLineArgs": "--gui"
+    "profiles": {
+        "Splitter": {
+            "commandName": "Project",
+            "commandLineArgs": "--gui"
+        }
     }
-  }
 }
